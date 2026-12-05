@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/amitkumar/01-first.c/12_celcius_to_fahrenheit'
+relocations:     []
+...
