@@ -3,7 +3,7 @@ int main() {
     float c,f;
     printf("Enter temperature in Celsius: ");
     scanf("%f", &c);
-    f = (c * 9 / 5) + 32;
+    f = (c * 9.0 / 5.0 )+ 32;
     printf("In Fahrenheit = %.2f\n", f);
     return 0;
 }

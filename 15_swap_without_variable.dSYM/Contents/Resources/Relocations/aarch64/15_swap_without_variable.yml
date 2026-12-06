@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/amitkumar/01-first.c/15_swap_without_variable'
+relocations:     []
+...
