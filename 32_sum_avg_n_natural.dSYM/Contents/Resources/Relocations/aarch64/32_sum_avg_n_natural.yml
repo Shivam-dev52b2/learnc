@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/amitkumar/01-first.c/32_sum_avg_n_natural'
+relocations:     []
+...
